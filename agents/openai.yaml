@@ -1,0 +1,8 @@
+interface:
+  display_name: "Seedance 日本 TikTok 营销视频"
+  short_description: "根据产品图生成15秒日本TikTok UGC营销视频分镜与日语台词"
+  brand_color: "#111827"
+  default_prompt: "Use $seedance-jp-tiktok-video to create a 15-second Japanese TikTok product video script from my product image and product name."
+
+policy:
+  allow_implicit_invocation: true
